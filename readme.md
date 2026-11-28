@@ -19,7 +19,7 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 
 # TODO:  
  
-- Fix corpse + accessories going into inventory instead of accessory slots
+- Test corpse + accessories going into inventory instead of accessory slots
 
   
 After new mods:
