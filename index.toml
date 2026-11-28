@@ -7255,6 +7255,11 @@ hash = "9f0bb46d1094d128bc3afa9d886c3362ac934b2a355fb27ebcda1fe8ba2d9c79"
 metafile = true
 
 [[files]]
+file = "mods/relics-regalia.pw.toml"
+hash = "1684ef7e937cf6fde866bbe746d8ff004c9bc5ec671caae820749c9a540880a8"
+metafile = true
+
+[[files]]
 file = "mods/relics-sun-eater.pw.toml"
 hash = "32546cea384e36608808eb926bada00cc412cafca50440d6494ed7b2bd640457"
 metafile = true

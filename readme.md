@@ -111,7 +111,7 @@ Just Zoom
 
 
 ------
-Removed mods:
+Disabled mods:
 Relics & Regalia (v0.2.3 incompatible with up to date Curios)
 
 
