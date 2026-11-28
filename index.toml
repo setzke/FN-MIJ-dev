@@ -6645,6 +6645,11 @@ hash = "f2c904da5a2fe95c08bfa6c4af96eafaaf2f3f283f9736de309529e1d58b6156"
 metafile = true
 
 [[files]]
+file = "mods/intrusion.pw.toml"
+hash = "3ddbb3c729e6ada0a76e18a915bf31120c7f063d26c08f8af913625a959c0110"
+metafile = true
+
+[[files]]
 file = "mods/ioticspellbooks.pw.toml"
 hash = "705de546efcaf92d271566d3c2fa563e5595990872702f76811ca3b03d246bcf"
 metafile = true
@@ -7077,6 +7082,11 @@ metafile = true
 [[files]]
 file = "mods/pack-analytics.pw.toml"
 hash = "1ba7983d2a871dd31cf9215dc810b0c95ed4c8bb9da8d4beb99ed28517519327"
+metafile = true
+
+[[files]]
+file = "mods/pack-engine.pw.toml"
+hash = "cd2bc3b17216d5bef84b4a6d524b20a2aacc647dabc14aa06d050e3974ba89eb"
 metafile = true
 
 [[files]]
