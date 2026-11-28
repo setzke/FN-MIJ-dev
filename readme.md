@@ -20,11 +20,7 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 # TODO:  
  
 - Fix corpse + accessories going into inventory instead of accessory slots
-- Test ragdollified corpses? Or leave double bodies
-- base create and all the compats, then expand
- 
-- should we add hamsters?
-  https://modrinth.com/mod/adorable-hamster-pets
+
   
 After new mods:
 - Better Combat... does this break anything?
@@ -114,7 +110,9 @@ Journeymap
 Just Zoom
 
 
-
+------
+Disabled mods:
+Relics & Regalia
 
 
 
