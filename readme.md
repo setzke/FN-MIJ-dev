@@ -24,6 +24,8 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 - Check on resource packs
 - List files needing manual change after move to stable
 - Different MOTD for DEV server.  
+- Update unsup.ini in zips (Prism has Garbage Collection for DH)
+
   
 After new mods:
 - Better Combat... does this break anything?

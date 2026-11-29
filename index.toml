@@ -2941,6 +2941,10 @@ file = "configureddefaults/README.md"
 hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 
 [[files]]
+file = "configureddefaults/config/adorablehamsterpets/ui.toml"
+hash = "47631363858d89e1bcf4a30e0b8be826800e8b9b171803fc02b9861ad2db7880"
+
+[[files]]
 file = "configureddefaults/config/consentmod.properties"
 hash = "ff05505a6518606e4a5d4609069d8d9273eaaa2bfb4fa164cd1cdb1361acf060"
 
@@ -6495,11 +6499,6 @@ metafile = true
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "8f1af185eaf7a3451f710eeb9a762857b12ecbb3bff77043fa96c3c310a27621"
-metafile = true
-
-[[files]]
-file = "mods/fusion.pw.toml"
-hash = "b7a30e53e85668e1947ddf22002d8db75d2c55f852432c97b972c69f4a51b269"
 metafile = true
 
 [[files]]
