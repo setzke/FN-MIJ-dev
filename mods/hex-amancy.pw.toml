@@ -11,3 +11,8 @@ mode = "metadata:curseforge"
 [update.curseforge]
 file-id = 8648590
 project-id = 1642102
+
+[option]
+description = "Server won't load with this currently."
+optional = true
+disabled = true
