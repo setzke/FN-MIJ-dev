@@ -2979,7 +2979,7 @@ hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "fc267281e78986ca86d9f9dfaf7f8e9ece46d15f3eb0f7d8ab3691a2959b8c02"
+hash = "d19862b67d8ecf0610f08200fbb0ac90399fb3a492a41272d63a34c7d872e833"
 
 [[files]]
 file = "configureddefaults/servers.dat"
@@ -6864,6 +6864,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "b9eea39bcf3797fe6221c607070e0910e7425a555afadd60badde8c83932dcbc"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfiggui.pw.toml"
+hash = "eea2174db0d4201b5c772681e1fea9b63ab8d1cb27ac9e4edf5279d82e517d36"
 metafile = true
 
 [[files]]
