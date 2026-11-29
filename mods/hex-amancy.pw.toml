@@ -15,4 +15,4 @@ project-id = 1642102
 [option]
 description = "Server won't load with this currently."
 optional = true
-disabled = true
+default = false
