@@ -114,6 +114,7 @@ Just Zoom
 Disabled mods:
 Relics & Regalia (v0.2.3 incompatible with up to date Curios)
 Hex: Amancy (server crashes before even loading)
+Dream Relics (server crash, just need server to load up once...)
 
 
 

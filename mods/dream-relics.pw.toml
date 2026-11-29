@@ -11,3 +11,8 @@ mode = "metadata:curseforge"
 [update.curseforge]
 file-id = 8020977
 project-id = 1510876
+
+[option]
+description = server crash
+default = false
+optional = true
