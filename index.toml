@@ -5603,6 +5603,11 @@ hash = "8d0321177fed4a0b48554c40158b43db62f6cdaa768f584ef6a11575dfaa6223"
 metafile = true
 
 [[files]]
+file = "mods/arcane-regalia.pw.toml"
+hash = "bd888531956664c0bf5b78adc22fa59d26ec27f9453bf671c753f74425e28f94"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
 metafile = true
@@ -5810,6 +5815,11 @@ metafile = true
 [[files]]
 file = "mods/caelus.pw.toml"
 hash = "da069e723737ae49203f7572eb774be0fd21f5f083ce7a7ee1bed25916befca8"
+metafile = true
+
+[[files]]
+file = "mods/camerapture.pw.toml"
+hash = "7b5dab6ef6885673fa9d54d49a8db82db4dd97e26a683c68d26b104bf6229a76"
 metafile = true
 
 [[files]]

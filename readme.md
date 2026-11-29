@@ -22,6 +22,7 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 - Fix Keybinds. H, B, many others.
 - Test corpse + accessories going into inventory instead of accessory slots
 - Check on resource packs
+- List files needing manual change after move to stable
   
 After new mods:
 - Better Combat... does this break anything?
@@ -54,7 +55,7 @@ After new mods:
     /dimensiontitle <dimension>  
 - Work on unsup colors.  
 
-- clean up more server vs client files (options and servers.dat aren't needed in server)
+- clean up more server vs client files (options and servers.dat aren't needed in server, as well as shaders and resource packs)
 
 
 ## *Backburner:*  
