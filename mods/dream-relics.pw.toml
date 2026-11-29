@@ -13,6 +13,6 @@ file-id = 8020977
 project-id = 1510876
 
 [option]
-description = server crash
+description = "server crash"
 default = false
 optional = true
