@@ -5714,7 +5714,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-paragliders-fork.pw.toml"
-hash = "fa0d8aa56518e7658edaa84fa188984c1b2caf901b1dd5cf656ade6801bda495"
+hash = "12cfeb858feeb76cd24a23fcd0f50848412e9a318db855157d2188fb191dd809"
 metafile = true
 
 [[files]]
@@ -6569,7 +6569,7 @@ metafile = true
 
 [[files]]
 file = "mods/hex-amancy.pw.toml"
-hash = "c9fc8dd28fe00beff268341a88e76f86bc734ac7d47977e602e05725357db858"
+hash = "ee4335ee4719c267ecdcc30587c09d17795b85e93cad4ce091c130884a9634ae"
 metafile = true
 
 [[files]]
@@ -7274,7 +7274,7 @@ metafile = true
 
 [[files]]
 file = "mods/relics-regalia.pw.toml"
-hash = "e420d007fcdf53fafb2da5f63fb978b4b0522e85a8b473b01da1767d67cd9777"
+hash = "1d1ead9ce2bad46d35ab4c7de47878404d69a6d0d870896982def56c45b99fe4"
 metafile = true
 
 [[files]]

@@ -23,6 +23,7 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 - Test corpse + accessories going into inventory instead of accessory slots
 - Check on resource packs
 - List files needing manual change after move to stable
+- Different MOTD for DEV server.  
   
 After new mods:
 - Better Combat... does this break anything?

@@ -14,5 +14,5 @@ project-id = 1693679
 
 [option]
 default = false
-optional = true
+optional = false
 description = "Incompatible with updated versions of Curios"

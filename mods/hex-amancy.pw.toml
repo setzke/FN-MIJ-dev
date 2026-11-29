@@ -13,6 +13,6 @@ file-id = 8648590
 project-id = 1642102
 
 [option]
-optional = true
+optional = false
 default = false
 description = "Server won't load with this currently."
