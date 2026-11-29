@@ -19,8 +19,9 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 
 # TODO:  
  
+- Fix Keybinds. H, B, many others.
 - Test corpse + accessories going into inventory instead of accessory slots
-
+- Check on resource packs
   
 After new mods:
 - Better Combat... does this break anything?
@@ -30,6 +31,8 @@ After new mods:
 - Ultamine keybind
 - SET UP ASHEN RIBBITS
 - SET UP ASHEN MACAWS BRIDGES
+- Test various animations
+- Where is the zeromod:Cursed Heart from? I can't put it on my head like it wants
 
   
 - Punchy recommends a resource pack for modded weapons
