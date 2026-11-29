@@ -5713,11 +5713,6 @@ hash = "1a2d77d1f57e6b4115bf8c16acfec107a6d8f7a957ab5f4c2e5ee1c11b037eb3"
 metafile = true
 
 [[files]]
-file = "mods/better-paragliders-fork.pw.toml"
-hash = "12cfeb858feeb76cd24a23fcd0f50848412e9a318db855157d2188fb191dd809"
-metafile = true
-
-[[files]]
 file = "mods/better-weaponry-mod.pw.toml"
 hash = "8bb7209016fb2427557d6dd669ea9f0de9602ef484bc03c05f261980abae89a8"
 metafile = true
@@ -6168,11 +6163,6 @@ hash = "02de249b5b9b7e3f21529a707d61e620fd69b4b614fae8c6d72d9e6b87afc7a0"
 metafile = true
 
 [[files]]
-file = "mods/dream-relics.pw.toml"
-hash = "73179fc34bfa626fe3bd563e5830a41606a77d4233613f6b6a29cff1dd365b25"
-metafile = true
-
-[[files]]
 file = "mods/drippy-loading-screen.pw.toml"
 hash = "73cce6c80201e42a69bd4f61da972a72c7b9632e15f5c3e5960655890b8415bc"
 metafile = true
@@ -6565,11 +6555,6 @@ metafile = true
 [[files]]
 file = "mods/hearths.pw.toml"
 hash = "aa2ee25935ff64f2626023b07c4a5eb750e3ea4a6225dc028d5fbe503d01e9c1"
-metafile = true
-
-[[files]]
-file = "mods/hex-amancy.pw.toml"
-hash = "ee4335ee4719c267ecdcc30587c09d17795b85e93cad4ce091c130884a9634ae"
 metafile = true
 
 [[files]]
@@ -7270,11 +7255,6 @@ metafile = true
 [[files]]
 file = "mods/relics-of-ruin.pw.toml"
 hash = "9f0bb46d1094d128bc3afa9d886c3362ac934b2a355fb27ebcda1fe8ba2d9c79"
-metafile = true
-
-[[files]]
-file = "mods/relics-regalia.pw.toml"
-hash = "1d1ead9ce2bad46d35ab4c7de47878404d69a6d0d870896982def56c45b99fe4"
 metafile = true
 
 [[files]]
