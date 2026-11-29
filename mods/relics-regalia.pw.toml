@@ -1,4 +1,4 @@
-name = "Relics & Regalia"
+name = "Relics And Regalia"
 filename = "relicsandregalia-0.2.3-forge-1.20.1.jar"
 side = "both"
 
@@ -13,6 +13,6 @@ file-id = 9351133
 project-id = 1693679
 
 [option]
-description = "Incompatible with updated versions of Curios"
 default = false
 optional = true
+description = "Incompatible with updated versions of Curios"

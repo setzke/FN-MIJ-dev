@@ -6551,7 +6551,7 @@ metafile = true
 
 [[files]]
 file = "mods/hex-amancy.pw.toml"
-hash = "b7a7da1a761cd8e397458914716da694a783289f2c5b0c4b13d490ecd43eee06"
+hash = "c9fc8dd28fe00beff268341a88e76f86bc734ac7d47977e602e05725357db858"
 metafile = true
 
 [[files]]
@@ -7256,7 +7256,7 @@ metafile = true
 
 [[files]]
 file = "mods/relics-regalia.pw.toml"
-hash = "a22c3725923a8c28fd6585eea6329340fe374473d741787b3c5b78fda79b59ae"
+hash = "e420d007fcdf53fafb2da5f63fb978b4b0522e85a8b473b01da1767d67cd9777"
 metafile = true
 
 [[files]]
