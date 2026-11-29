@@ -6551,7 +6551,7 @@ metafile = true
 
 [[files]]
 file = "mods/hex-amancy.pw.toml"
-hash = "1b03a12d5e670f46300aa3e1df92fd5c40768fd55c8e5913ac34f86d49e71f9f"
+hash = "70961881c0365c36708bf90c5ad15e228c7eac2a518896e9fdd1e4cd74564dd6"
 metafile = true
 
 [[files]]
@@ -7992,4 +7992,4 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "7b92f2b512990617e75f6de965df040ba9042699d129ebf2c3a8511ed3d2440c"
+hash = "eb175f0b60db790857f79860f07aeff7944b5f13944de30fdee1459ca73dd2e8"
