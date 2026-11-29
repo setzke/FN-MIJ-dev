@@ -2941,6 +2941,10 @@ file = "configureddefaults/README.md"
 hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 
 [[files]]
+file = "configureddefaults/config/consentmod.properties"
+hash = "ff05505a6518606e4a5d4609069d8d9273eaaa2bfb4fa164cd1cdb1361acf060"
+
+[[files]]
 file = "configureddefaults/config/cosycritters.json"
 hash = "196b9a9c022bfa77cfd97cdadc40c40853ddead525954353003dac3c2dcb675c"
 
@@ -5701,7 +5705,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-paragliders-fork.pw.toml"
-hash = "87a5c1ed3a0fc54b8ddcd5a633e4ec7596067dfe423bdca134fed8b4e381a806"
+hash = "3a93aa81b73ac4572c4351e0fa902dbda4c21a635df281d5e42cd60c7d4da926"
 metafile = true
 
 [[files]]
@@ -7992,4 +7996,4 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "eb175f0b60db790857f79860f07aeff7944b5f13944de30fdee1459ca73dd2e8"
+hash = "3927149db4413a51c945539fbd471f53a5a857b19b78377801044e2e09fe1ad8"
