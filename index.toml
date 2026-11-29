@@ -7256,7 +7256,7 @@ metafile = true
 
 [[files]]
 file = "mods/relics-regalia.pw.toml"
-hash = "28e721343f25fc9b7a37f876b105740b2643a7683fb198a75361c07a779d56d9"
+hash = "1684ef7e937cf6fde866bbe746d8ff004c9bc5ec671caae820749c9a540880a8"
 metafile = true
 
 [[files]]
@@ -7992,4 +7992,4 @@ metafile = true
 
 [[files]]
 file = "unsup.ini"
-hash = "eb175f0b60db790857f79860f07aeff7944b5f13944de30fdee1459ca73dd2e8"
+hash = "7b92f2b512990617e75f6de965df040ba9042699d129ebf2c3a8511ed3d2440c"
