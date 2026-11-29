@@ -13,6 +13,6 @@ file-id = 9351133
 project-id = 1693679
 
 [option]
+description = "Incompatible with updated versions of Curios"
 optional = true
 default = false
-description = "Incompatible with updated versions of Curios"
