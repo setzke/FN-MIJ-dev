@@ -2970,6 +2970,10 @@ file = "configureddefaults/config/fancymenu/customization/gamemenu.txt"
 hash = "bc6f0245527692e4058dd503c6fe400ab245105eab415833a56cdad0c40b9528"
 
 [[files]]
+file = "configureddefaults/config/jei/client/jei-client.ini"
+hash = "8a08510cf73ebbd93ac7a4f5b7809e2f956363cae39052b0df0afbdad06889c7"
+
+[[files]]
 file = "configureddefaults/config/nukacraft-client.toml"
 hash = "e804ebd13abd9cd63ea83241ec937748e61fdcbc3b6251aee9d5007a2535ea5b"
 
@@ -2979,7 +2983,7 @@ hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "d19862b67d8ecf0610f08200fbb0ac90399fb3a492a41272d63a34c7d872e833"
+hash = "65a29608ef5d297a9d00a2435c9795cbc631b4d28bba107bc320428726c1d44d"
 
 [[files]]
 file = "configureddefaults/servers.dat"

@@ -19,6 +19,8 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 
 # TODO:  
  
+- Try Fabric "OPAC FIXES", see if stable https://www.curseforge.com/minecraft/mc-mods/opac-fixes
+  - does it even do anything for me? Like help with Supplementaries?
 - Fix Keybinds. H, B, many others.
 - Test corpse + accessories going into inventory instead of accessory slots
 - Check on resource packs
