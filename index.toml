@@ -5903,7 +5903,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "bc9fdfbabc85435b6df988c762ba0153412d280920e18ab8fa00d92cd87c7638"
+hash = "9b8e612105802801c05bb029a54d7727482fc3a331afc5eb9aafc916c28d4d5e"
 metafile = true
 
 [[files]]
@@ -6552,6 +6552,11 @@ hash = "cfd6e4b9eb13eb30b49a629c7ed92e87d16b700589e95af795e9a7bfe2854998"
 metafile = true
 
 [[files]]
+file = "mods/healing-campfire.pw.toml"
+hash = "8fbc29a6c66b40ebb7b33ab0dba8aef9afd12dbafa57c485e2167621f54e9e57"
+metafile = true
+
+[[files]]
 file = "mods/hearths.pw.toml"
 hash = "aa2ee25935ff64f2626023b07c4a5eb750e3ea4a6225dc028d5fbe503d01e9c1"
 metafile = true
@@ -7009,6 +7014,11 @@ metafile = true
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "36978dd026fcf9884e8b76633b126dfede9603bf1700d23faa7847ccdbbe5005"
+metafile = true
+
+[[files]]
+file = "mods/no-hostiles-around-campfire.pw.toml"
+hash = "a20c491d5029a6bc3bf21683a8f9f17e4d264318027576b2182b5262bc303b8a"
 metafile = true
 
 [[files]]
