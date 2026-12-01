@@ -2971,7 +2971,7 @@ hash = "bc6f0245527692e4058dd503c6fe400ab245105eab415833a56cdad0c40b9528"
 
 [[files]]
 file = "configureddefaults/config/jei/client/jei-client.ini"
-hash = "8a08510cf73ebbd93ac7a4f5b7809e2f956363cae39052b0df0afbdad06889c7"
+hash = "e335b70471b1d76a2f9548f216e6fc7251e31395b631b4189e008e24e95c1662"
 
 [[files]]
 file = "configureddefaults/config/nukacraft-client.toml"
