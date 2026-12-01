@@ -19,15 +19,12 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 
 # TODO:  
  
-- Try Fabric "OPAC FIXES", see if stable https://www.curseforge.com/minecraft/mc-mods/opac-fixes
-  - does it even do anything for me? Like help with Supplementaries?
 - Fix Keybinds. H, B, many others.
 - Test corpse + accessories going into inventory instead of accessory slots
-- Check on resource packs
 - List files needing manual change after move to stable
-- Different MOTD for DEV server.  
 - Update unsup.ini in zips (Prism has Garbage Collection for DH)
-- Ragdoll keybind?
+- Try Fabric "OPAC FIXES", see if stable https://www.curseforge.com/minecraft/mc-mods/opac-fixes
+  - does it even do anything for me? Like help with Supplementaries?
   
 After new mods:
 - Better Combat... does this break anything?

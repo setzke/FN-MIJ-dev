@@ -2983,11 +2983,11 @@ hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "65a29608ef5d297a9d00a2435c9795cbc631b4d28bba107bc320428726c1d44d"
+hash = "8dbb20b60c29e5be4741f1086315e44e069c9ee5f8e0d854880884e35b8643cc"
 
 [[files]]
 file = "configureddefaults/servers.dat"
-hash = "63be27c2accf0b63d19aa71fa5e864b8a15dbc00e88a0211d96f954541d32476"
+hash = "50d6ec733565f9bef12379e697797b9541c5eacf421b0104685d127023f4932c"
 
 [[files]]
 file = "defaultconfigs/CoroUtil/General.toml"

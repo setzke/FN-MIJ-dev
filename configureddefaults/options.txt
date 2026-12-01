@@ -34,6 +34,7 @@ key_key.map_atlases.zoom_in_minimap:key.keyboard.unknown:NONE
 key_key.map_atlases.zoom_out_minimap:key.keyboard.unknown:NONE
 key_key.mute_microphone:key.keyboard.m:CONTROL
 key_key.ragdollifiedpr.charge_aed:key.keyboard.r:ALT
+key_key.ragdollifiedreactions.toggle:key.keyboard.h:ALT
 key_key.ragdollifiedreactions.toggle:key.keyboard.unknown:NONE
 key_key.simplytooltips.capture_gif:key.keyboard.unknown
 key_key.structure_gel.open_building_tool_gui:key.keyboard.unknown:NONE
