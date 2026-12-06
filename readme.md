@@ -18,13 +18,17 @@ https://github.com/setzke/FN-MIJ-dev/releases/download/zip/FN-MIJ-dev.Server.zip
 <summary>My personal area:</summary>  
 
 # TODO:  
- 
+
+- Get Dev back in parity with whatever inane changes were made to main.
+- TEST USING PACKWIZ INSTALLER for server. Heck, for Prism too!
 - Fix Keybinds. H, B, many others.
 - Test corpse + accessories going into inventory instead of accessory slots
 - List files needing manual change after move to stable
 - Update unsup.ini in zips (Prism has Garbage Collection for DH)
 - Try Fabric "OPAC FIXES", see if stable https://www.curseforge.com/minecraft/mc-mods/opac-fixes
   - does it even do anything for me? Like help with Supplementaries?
+- Look into simply swords, and the mods it mentioned. https://modrinth.com/mod/simply-swords
+  
   
 After new mods:
 - Better Combat... does this break anything?

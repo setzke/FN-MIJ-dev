@@ -5936,6 +5936,11 @@ hash = "5f223432c39d455787831cebdb996b81e8ea0d9ed3349aab84913c39378c2d14"
 metafile = true
 
 [[files]]
+file = "mods/controlify-forgified.pw.toml"
+hash = "5837462d7d7e0030197d73a2a488df9d7789e34f08a2fbc58900b04afec02c4f"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "1e56f528d8e21b0cf9c52c3d6deea2a4eafa408170b39a070195dbf66617f373"
 metafile = true
@@ -7226,6 +7231,11 @@ hash = "690f9afcc1b47f193a8b0f6389e7f71c6ea41e8df6873d6a8bb690bba3749054"
 metafile = true
 
 [[files]]
+file = "mods/ready-player-fun.pw.toml"
+hash = "edc8f61a5f6da5daa9ff1781cfd604f55165cec15287dffe2a70f3417b99e3be"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled-chipped.pw.toml"
 hash = "b48663b752db1506be55502b1dc79d1c32ece6a407803f37c853ef3574c2bbfc"
 metafile = true
@@ -7318,6 +7328,11 @@ metafile = true
 [[files]]
 file = "mods/scholar.pw.toml"
 hash = "4fd48a95f80ef2750113a9d15e20dbde28d3c6c597b6755916cf3972ac612692"
+metafile = true
+
+[[files]]
+file = "mods/screencopy.pw.toml"
+hash = "e716089ce8ebc3a10d4c0c2231636d3b52691af846ac0f398ed56b9701a82363"
 metafile = true
 
 [[files]]
