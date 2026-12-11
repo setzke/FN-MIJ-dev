@@ -1,3 +1,8 @@
+> [!CAUTION]
+> **ARCHIVED REPOSITORY:**  
+> This repository is no longer maintained. All future updates and active development have moved to **[Midnight in January (MIJ)](https://github.com/setzke/MIJ)**.
+---
+
 This repository is my actively building a pack to practice/learn Github and packwiz.
 
 Original modpack base is from here:  
